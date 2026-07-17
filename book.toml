@@ -1,0 +1,18 @@
+[book]
+authors = ["Jnyandeep"]
+language = "en"
+src = "src"
+title = "Advanced Rust Explained"
+description = "Deep explanations of advanced Rust: ownership, traits, concurrency, async, unsafe, macros, and API design."
+
+[output.html]
+default-theme = "navy"
+preferred-dark-theme = "navy"
+fold.enable = true
+fold.level = 1
+site-url = "/advanced-rust-features/"
+git-repository-url = "https://github.com/jny0444/advanced-rust-features"
+edit-url-template = "https://github.com/jny0444/advanced-rust-features/edit/main/{path}"
+
+[output.html.search]
+enable = true
