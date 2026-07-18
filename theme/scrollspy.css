@@ -1,0 +1,42 @@
+#sidebar .chapter-item.has-in-page-toc {
+    display: block;
+    padding-bottom: 0.35rem;
+}
+
+#sidebar .in-page-toc {
+    margin: 0.35rem 0 0.45rem 0.75rem;
+    padding: 0.1rem 0 0.1rem 1rem;
+    border-inline-start: 2px solid var(--sidebar-active, #ffb454);
+    list-style: none;
+}
+
+#sidebar .in-page-toc li {
+    margin: 0;
+}
+
+#sidebar .in-page-toc a {
+    display: block;
+    padding: 0.3rem 0.5rem;
+    color: var(--sidebar-fg);
+    font-size: 0.9em;
+    line-height: 1.45;
+    text-decoration: none;
+    transition:
+        color 120ms ease,
+        background-color 120ms ease;
+}
+
+#sidebar .in-page-toc a:hover {
+    color: var(--sidebar-active, #ffb454);
+}
+
+#sidebar .in-page-toc a.active-heading {
+    color: var(--sidebar-active, #ffb454);
+    font-weight: 600;
+}
+
+@media print {
+    #sidebar .in-page-toc {
+        display: none;
+    }
+}

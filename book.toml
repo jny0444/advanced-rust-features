@@ -8,6 +8,8 @@ description = "Deep explanations of advanced Rust: ownership, traits, concurrenc
 [output.html]
 default-theme = "navy"
 preferred-dark-theme = "navy"
+additional-css = ["theme/scrollspy.css"]
+additional-js = ["theme/scrollspy.js"]
 fold.enable = true
 fold.level = 1
 site-url = "/advanced-rust-features/"
